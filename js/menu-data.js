@@ -135,22 +135,16 @@ window.MENU = [
     ]
   },
   {
-    id: "mounjaro", icon: "pen", img: "images/medical13_img.png",
-    t: ["マンジャロ・ゼップバウンド", "Mounjaro / Zepbound", "Mounjaro・Zepbound（替尔泊肽）", "마운자로・젭바운드"],
+    id: "zepbound", icon: "pen", img: "images/medical13_img.png",
+    t: ["ゼップバウンド", "Zepbound", "Zepbound（替尔泊肽）", "젭바운드"],
     lead: [
-      "2型糖尿病治療および肥満症治療に用いられる「マンジャロ・ゼップバウンド（一般名：チルゼパチド）」による治療を行っています。週1回の皮下注射で、2.5mg〜15mgのすべての用量を取り扱っています。適応は医師が診察のうえ判断し、用量は安全性を重視して段階的に調整します。オンライン診療にも対応しています。",
-      "We offer treatment with Mounjaro / Zepbound (tirzepatide), used for type 2 diabetes and obesity. It is a once-weekly subcutaneous injection and we carry all doses from 2.5 mg to 15 mg. The doctor decides whether it is suitable after an examination, and the dose is adjusted step by step with safety first. Online consultation is also available.",
-      "本院提供用于2型糖尿病及肥胖症治疗的“Mounjaro・Zepbound（通用名：替尔泊肽）”治疗。每周一次皮下注射，备有2.5mg～15mg全部剂量。是否适用由医师诊察后判断，剂量以安全为重逐步调整。也可进行线上诊疗。",
-      "2형 당뇨병 및 비만 치료에 사용되는 ‘마운자로・젭바운드(일반명: 티르제파타이드)’ 치료를 시행합니다. 주 1회 피하주사이며 2.5mg~15mg 전 용량을 취급합니다. 적응 여부는 의사가 진찰 후 판단하며, 용량은 안전을 중시하여 단계적으로 조정합니다. 온라인 진료도 가능합니다."
+      "肥満症治療に用いられる「ゼップバウンド（一般名：チルゼパチド）」による治療を行っています。週1回の皮下注射で、2.5mg〜15mgのすべての用量を取り扱っています。適応は医師が診察のうえ判断し、用量は安全性を重視して段階的に調整します。オンライン診療にも対応しています。",
+      "We offer treatment with Zepbound (tirzepatide), used for obesity. It is a once-weekly subcutaneous injection and we carry all doses from 2.5 mg to 15 mg. The doctor decides whether it is suitable after an examination, and the dose is adjusted step by step with safety first. Online consultation is also available.",
+      "本院提供用于肥胖症治疗的“Zepbound（通用名：替尔泊肽）”治疗。每周一次皮下注射，备有2.5mg～15mg全部剂量。是否适用由医师诊察后判断，剂量以安全为重逐步调整。也可进行线上诊疗。",
+      "비만 치료에 사용되는 ‘젭바운드(일반명: 티르제파타이드)’ 치료를 시행합니다. 주 1회 피하주사이며 2.5mg~15mg 전 용량을 취급합니다. 적응 여부는 의사가 진찰 후 판단하며, 용량은 안전을 중시하여 단계적으로 조정합니다. 온라인 진료도 가능합니다."
     ],
     blocks: [
       { fee: [
-          [["マンジャロ皮下注 2.5mg（1本）", "Mounjaro 2.5 mg (1 pen)"], 3120],
-          [["マンジャロ皮下注 5mg（1本）", "Mounjaro 5 mg (1 pen)"], 4300],
-          [["マンジャロ皮下注 7.5mg（1本）", "Mounjaro 7.5 mg (1 pen)"], 5800],
-          [["マンジャロ皮下注 10mg（1本）", "Mounjaro 10 mg (1 pen)"], 7400],
-          [["マンジャロ皮下注 12.5mg（1本）", "Mounjaro 12.5 mg (1 pen)"], 8900],
-          [["マンジャロ皮下注 15mg（1本）", "Mounjaro 15 mg (1 pen)"], 9900],
           [["ゼップバウンド 2.5mg（1本）", "Zepbound 2.5 mg (1 pen)"], 4720],
           [["ゼップバウンド 5mg（1本）", "Zepbound 5 mg (1 pen)"], 7460],
           [["ゼップバウンド 7.5mg（1本）", "Zepbound 7.5 mg (1 pen)"], 9350],
