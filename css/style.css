@@ -102,11 +102,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .nav-open .menu-btn span::after { top: 0; transform: rotate(-45deg); }
 
 .nav {
-  position: fixed; inset: var(--head-h) 0 0 0; z-index: 45;
+  position: fixed; top: var(--head-h); left: 0; right: 0; bottom: auto; height: calc(100vh - var(--head-h)); height: calc(100dvh - var(--head-h)); z-index: 45;
   background: var(--bg); padding: 18px 20px calc(var(--bar-h) + 40px);
   overflow-y: auto; transform: translateY(-8px); opacity: 0; visibility: hidden; transition: .22s;
 }
 .nav-open .nav { transform: none; opacity: 1; visibility: visible; }
+body.nav-open { overflow: hidden; }
 .nav a {
   display: flex; align-items: center; justify-content: space-between;
   padding: 16px 6px; border-bottom: 1px dashed var(--leaf-200);
@@ -332,7 +333,8 @@ html:not(:lang(ja)) .tr-note { display: block; }
   body { font-size: 17px; }
   .brand img { width: 230px; }
   .menu-btn { display: none; }
-  .nav { position: static; inset: auto; transform: none; opacity: 1; visibility: visible; background: none; padding: 0; overflow: visible; display: flex; gap: 2px; order: 0; }
+  body.nav-open { overflow: visible; }
+  .nav { position: static; inset: auto; height: auto; transform: none; opacity: 1; visibility: visible; background: none; padding: 0; overflow: visible; display: flex; gap: 2px; order: 0; }
   .nav a { border: 0; padding: 8px 11px; font-size: 14.5px; border-radius: 999px; white-space: nowrap; }
   .nav a::after { display: none; }
   .nav a:hover { background: var(--leaf-100); }
